@@ -1,0 +1,24 @@
+[package]
+name = "eikopixel-png"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+authors = ["Ribose Inc. <open.source@ribose.com>"]
+license = "BSD-2-Clause"
+description = "Python bindings for eikopixel-png: PNG chunk-tree model, strict decode, RGBA-8 pixel surface, and byte-faithful serializer"
+repository = "https://github.com/eikopixel/eikopixel-png-python"
+publish = false
+
+[lib]
+name = "eikopixel_png"
+crate-type = ["cdylib"]
+
+[dependencies]
+# PyO3 0.30 with the stable ABI (abi3-py310): one wheel per platform serves
+# every CPython from 3.10.
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py310"] }
+# The PNG chunk-tree model is the published eikopixel-png crate (crates.io).
+eikopixel-png = "0.2.1"
+# The format-free raster super-model whose ToSurface/FromSurface projections
+# eikopixel-png implements (`eikopixel_png::eikopixel`).
+eikopixel = "0.1.1"
