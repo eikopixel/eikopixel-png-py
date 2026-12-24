@@ -1,0 +1,14 @@
+# Rust
+/target/
+# Python / maturin
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+# Extension modules built in place
+*.so
+*.pyd
+*.dylib

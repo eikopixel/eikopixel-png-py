@@ -1,0 +1,38 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "eikopixel-png"
+# Keep in sync with Cargo.toml (the extension reports CARGO_PKG_VERSION as
+# eikopixel_png.__version__).
+version = "0.1.0"
+description = "Python bindings for eikopixel-png: PNG chunk-tree model, strict decode, RGBA-8 pixel surface, and byte-faithful serializer"
+readme = "README.md"
+license = { text = "BSD-2-Clause" }
+requires-python = ">=3.10"
+authors = [{ name = "Ribose Inc.", email = "open.source@ribose.com" }]
+keywords = ["png", "image", "graphics", "eikopixel"]
+classifiers = [
+  "Programming Language :: Rust",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/eikopixel/eikopixel-png-py"
+Source = "https://github.com/eikopixel/eikopixel-png-py"
+Engine = "https://github.com/eikogram/eikogram-emf-ruby"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+module-name = "eikopixel_png"
+# Mixed Rust/Python layout: `python/eikopixel_png/` carries the package
+# `__init__.py`, the PEP 561 stub `__init__.pyi` and `py.typed`; maturin
+# adds the compiled extension inside the package.
+python-source = "python"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
