@@ -2,7 +2,7 @@ name: Publish to PyPI
 
 # Trusted publishing (OIDC): requires the owner-side publisher registration
 # on pypi.org — pending publisher for project name `eikopixel-png`, owner
-# `eikopixel`, repository `eikopixel-png-python`, workflow `publish.yml`, environment
+# `eikopixel`, repository `eikopixel-png-py`, workflow `publish.yml`, environment
 # `pypi`. No API token.
 #
 # Owner-gated via workflow_dispatch. The version comes from the repository

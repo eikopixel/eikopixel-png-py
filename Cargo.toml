@@ -6,7 +6,7 @@ rust-version = "1.85"
 authors = ["Ribose Inc. <open.source@ribose.com>"]
 license = "BSD-2-Clause"
 description = "Python bindings for eikopixel-png: PNG chunk-tree model, strict decode, RGBA-8 pixel surface, and byte-faithful serializer"
-repository = "https://github.com/eikopixel/eikopixel-png-python"
+repository = "https://github.com/eikopixel/eikopixel-png-py"
 publish = false
 
 [lib]

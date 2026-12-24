@@ -22,8 +22,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/eikopixel/eikopixel-png-python"
-Source = "https://github.com/eikopixel/eikopixel-png-python"
+Homepage = "https://github.com/eikopixel/eikopixel-png-py"
+Source = "https://github.com/eikopixel/eikopixel-png-py"
 Engine = "https://github.com/eikogram/eikogram-emf-ruby"
 
 [tool.maturin]
