@@ -161,6 +161,13 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 ```
 
+`tests/test_testsuite.py` replays the shared
+[eikopixel-png-testsuite](https://github.com/eikopixel/eikopixel-png-testsuite)
+corpus and its `expectations/manifest.json` when a checkout sits next to this
+repository (or is named by `$EIKOPIXEL_PNG_TESTSUITE`): valid fixtures decode
+to the manifest's IHDR, chunk and frame facts, and invalid fixtures raise
+`PngError`. CI checks the testsuite out alongside this repository.
+
 Layout: the Rust extension crate is `src/lib.rs`; `python/eikopixel_png/`
 holds the package `__init__.py`, the type stub `__init__.pyi` and the
 `py.typed` marker (maturin's mixed source layout, `python-source =
